@@ -1,0 +1,50 @@
+.root {
+    -fx-background-color: #f4f4f4;
+    -fx-font-family: Arial;
+}
+
+.titulo {
+    -fx-background-color: #0f5c63;
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-padding: 15px;
+    -fx-max-width: infinity;
+}
+
+.subtitulo {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.contenedor {
+    -fx-padding: 30px;
+}
+
+.label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.text-field {
+    -fx-pref-width: 250px;
+    -fx-pref-height: 35px;
+}
+
+.btn-registrar {
+    -fx-background-color: #0f7b72;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-pref-width: 120px;
+    -fx-pref-height: 40px;
+}
+
+.btn-limpiar {
+    -fx-background-color: #8a9aa8;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-pref-width: 120px;
+    -fx-pref-height: 40px;
+}

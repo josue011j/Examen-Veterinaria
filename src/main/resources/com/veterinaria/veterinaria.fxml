@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.veterinaria.VeterinariaController">
+
+    <top>
+        <Label text="Registro de Paciente Veterinario"
+               styleClass="titulo"/>
+    </top>
+
+    <center>
+
+        <VBox spacing="20" styleClass="contenedor">
+
+            <Label text="Datos de la mascota"
+                   styleClass="subtitulo"/>
+
+            <GridPane hgap="20" vgap="20">
+
+                <Label text="Nombre de la mascota"
+                       GridPane.columnIndex="0"
+                       GridPane.rowIndex="0"/>
+
+                <TextField fx:id="txtMascota"
+                           GridPane.columnIndex="0"
+                           GridPane.rowIndex="1"/>
+
+                <Label text="Tipo de mascota"
+                       GridPane.columnIndex="1"
+                       GridPane.rowIndex="0"/>
+
+                <TextField fx:id="txtTipo"
+                           GridPane.columnIndex="1"
+                           GridPane.rowIndex="1"/>
+
+                <Label text="Raza"
+                       GridPane.columnIndex="0"
+                       GridPane.rowIndex="2"/>
+
+                <TextField fx:id="txtRaza"
+                           GridPane.columnIndex="0"
+                           GridPane.rowIndex="3"/>
+
+                <Label text="Edad"
+                       GridPane.columnIndex="1"
+                       GridPane.rowIndex="2"/>
+
+                <TextField fx:id="txtEdad"
+                           GridPane.columnIndex="1"
+                           GridPane.rowIndex="3"/>
+
+                <Label text="Nombre del dueño"
+                       GridPane.columnIndex="0"
+                       GridPane.rowIndex="4"/>
+
+                <TextField fx:id="txtDueno"
+                           GridPane.columnIndex="0"
+                           GridPane.rowIndex="5"/>
+
+                <Label text="Motivo de la visita"
+                       GridPane.columnIndex="1"
+                       GridPane.rowIndex="4"/>
+
+                <TextField fx:id="txtMotivo"
+                           GridPane.columnIndex="1"
+                           GridPane.rowIndex="5"/>
+
+            </GridPane>
+
+            <HBox spacing="20">
+
+                <Button text="Registrar"
+                        onAction="#registrar"
+                        styleClass="btn-registrar"/>
+
+                <Button text="Limpiar"
+                        onAction="#limpiar"
+                        styleClass="btn-limpiar"/>
+
+            </HBox>
+
+        </VBox>
+
+    </center>
+
+</BorderPane>
